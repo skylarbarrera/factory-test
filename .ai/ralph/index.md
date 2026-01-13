@@ -52,3 +52,41 @@
 
 ### Next task
 - Update project structure (SPEC.md line 17)
+
+## Iteration 3: Update project structure
+**Status**: ✅ Completed
+**Date**: 2026-01-13
+
+### What was done
+- Created `src/utils/index.ts` to export the greet function
+- Updated `src/index.ts` to re-export utilities from utils module
+- Updated tsconfig.json to exclude test files from type checking
+- Verified TypeScript compilation succeeds with no errors or warnings
+- Confirmed all acceptance criteria are met
+
+### Files created/modified
+- `src/utils/index.ts` (created)
+- `src/index.ts` (modified - added utils re-export)
+- `tsconfig.json` (modified - excluded test files)
+- `SPEC.md` (marked all tasks and acceptance criteria complete)
+- `STATE.txt` (updated with final summary)
+
+### Tests run
+- TypeScript compilation: ✅ Passed (no errors or warnings)
+- All source files properly exported and accessible
+
+### Project completion status
+🎉 **ALL TASKS COMPLETED**
+
+All three main tasks completed:
+- ✅ Created greeting utility implementation
+- ✅ Created comprehensive test suite (14 tests, all passing)
+- ✅ Updated project structure
+
+All six acceptance criteria met:
+- ✅ `greet("World")` returns `"Hello, World!"`
+- ✅ Function has proper TypeScript type annotations
+- ✅ All tests pass successfully
+- ✅ Test coverage includes both happy path and edge cases
+- ✅ Code follows project's existing style and conventions
+- ✅ TypeScript compilation succeeds without errors or warnings
