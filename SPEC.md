@@ -9,7 +9,7 @@ Create a simple greeting utility function with TypeScript support and comprehens
   - Implement `greet(name: string): string` function that returns `Hello, {name}!`
   - Add proper TypeScript type annotations
   - Add JSDoc documentation for the function
-- [ ] Create test suite
+- [x] Create test suite
   - Create `src/utils/greeting.test.ts` file
   - Add test case for normal greeting functionality
   - Add test cases for edge cases (empty string, special characters, etc.)

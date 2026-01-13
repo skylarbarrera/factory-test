@@ -8,3 +8,14 @@
 - Verified TypeScript compilation succeeds with no errors
 - Function returns "Hello, {name}!" as expected
 
+## Iteration 2 - Completed
+- Created comprehensive test suite in `src/utils/greeting.test.ts`
+- Added 14 test cases covering:
+  - Happy path: World, Alice, Bob
+  - Edge cases: empty string, single char, spaces, hyphens, apostrophes, accents
+  - Unicode: emoji, Chinese characters, Arabic characters
+  - Very long names (100 chars)
+- Created vitest.config.ts for test configuration
+- Created test-runner.js as fallback test executor
+- All 14 tests passed successfully
+

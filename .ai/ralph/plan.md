@@ -1,32 +1,36 @@
-# Iteration 1 Plan: Create greeting utility implementation
+# Iteration 2 Plan: Create test suite
 
 ## Goal
-Create `src/utils/greeting.ts` with a `greet(name: string): string` function that:
-- Returns `Hello, {name}!`
-- Has proper TypeScript type annotations
-- Has JSDoc documentation
-- Is a pure function (no side effects)
+Create comprehensive test suite for the `greet` function with:
+- Test file `src/utils/greeting.test.ts`
+- Test case for normal greeting functionality
+- Test cases for edge cases (empty string, special characters, etc.)
+- Proper test coverage meeting project standards
 
 ## Files to Create/Modify
-- **Create**: `src/utils/greeting.ts` - Main implementation file
+- **Create**: `src/utils/greeting.test.ts` - Test suite file
 
 ## Implementation Steps
-1. Create `src/utils/` directory if it doesn't exist
-2. Create `greeting.ts` file with:
-   - JSDoc comment explaining the function
-   - Type-safe function signature
-   - Simple implementation returning formatted string
-3. Verify TypeScript compilation works
+1. Create `greeting.test.ts` file in `src/utils/`
+2. Import the `greet` function
+3. Add test cases:
+   - Happy path: normal names like "World", "Alice", "Bob"
+   - Edge cases:
+     - Empty string ""
+     - Single character names
+     - Names with special characters (accents, hyphens, apostrophes)
+     - Names with spaces
+     - Very long names
+     - Unicode characters
+4. Set up Vitest configuration if needed
+5. Run tests to verify they pass
 
 ## Tests
-No tests in this iteration - tests are in task 2.
-Will verify the code compiles with `bun tsc --noEmit` or similar.
+Run test suite with `npm test` or equivalent command
 
 ## Exit Criteria
-- [ ] `src/utils/greeting.ts` file exists
-- [ ] `greet(name: string): string` function implemented
-- [ ] Function returns `Hello, {name}!` format
-- [ ] JSDoc documentation added
-- [ ] TypeScript types are correct
-- [ ] Code compiles without errors
-- [ ] First checkbox in SPEC.md marked complete
+- [ ] `src/utils/greeting.test.ts` file exists
+- [ ] Tests cover normal greeting functionality
+- [ ] Tests cover edge cases
+- [ ] All tests pass successfully
+- [ ] Second checkbox in SPEC.md marked complete
