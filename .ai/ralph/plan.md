@@ -1,40 +1,27 @@
-# Iteration 2 Plan: Create comprehensive test suite
+# Iteration 3 Plan: Update project exports
 
 ## Goal
-Create comprehensive test suite for the farewell function with edge case coverage.
+Update project exports to include the farewell function, making it available for import from the main module.
 
 ## Files to Create/Modify
-- Create: `src/utils/farewell.test.ts` - Test suite with multiple test cases
+- Modify: `src/index.ts` - Add export for farewell function
 
 ## Implementation Details
-1. Set up test framework (need to determine which one - likely Jest or Node test runner)
-2. Create test file with test cases:
-   - Basic functionality: `farewell("John")` returns `"Goodbye, John!"`
-   - Empty string: `farewell("")` returns `"Goodbye, !"`
-   - Special characters: `farewell("José")`, `farewell("O'Brien")`
-   - Unicode: `farewell("李明")`, `farewell("🎉")`
-   - Whitespace: `farewell("  John  ")` - test leading/trailing spaces
-   - Long names
-   - Numbers in names: `farewell("John123")`
-3. Install test dependencies
-4. Add test script to package.json
+1. Read current `src/index.ts` to understand export pattern
+2. Add export for farewell function from utils/farewell
+3. Verify the export works correctly
 
 ## Tests to Run
-- Execute test suite and ensure all tests pass
-- Type check with `npx tsc --noEmit`
+- Type check with `npm run type-check`
+- Verify import works (manual check or simple test)
+- Run existing tests to ensure nothing broke
 
 ## Exit Criteria
-- [x] Test file created at `src/utils/farewell.test.ts`
-- [x] All test cases implemented:
-  - Basic functionality test
-  - Empty string test
-  - Special characters test
-  - Unicode test
-  - Whitespace handling test
-- [x] Test framework installed and configured
-- [x] All tests pass
-- [x] Code type-checks successfully
+- [x] farewell function exported from src/index.ts
+- [x] Export follows existing patterns in the project
+- [x] Type checking passes
+- [x] All tests still pass
 
 ## Notes
-- Need to choose appropriate test framework (Jest, Vitest, or Node built-in test runner)
-- Consider using Node's built-in test runner for simplicity
+- Current src/index.ts has a hello() function
+- Should add farewell export alongside existing exports
