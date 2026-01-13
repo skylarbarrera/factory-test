@@ -1,2 +1,10 @@
 # Progress Log
 
+## Iteration 1 - Completed
+- Created `src/utils/greeting.ts` with `greet(name: string): string` function
+- Added JSDoc documentation
+- Added TypeScript type annotations
+- Set up project with TypeScript and tsconfig.json
+- Verified TypeScript compilation succeeds with no errors
+- Function returns "Hello, {name}!" as expected
+
