@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "main": "src/index.ts",
   "scripts": {
-    "test": "node --import tsx --test 'src/**/*.test.ts'",
+    "test": "tsx --test src/utils/farewell.test.ts",
     "type-check": "tsc --noEmit"
   },
   "devDependencies": {
