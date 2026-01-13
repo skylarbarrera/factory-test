@@ -4,7 +4,7 @@
 Create a new farewell utility function that generates personalized goodbye messages and ensure it's properly tested.
 
 ## Tasks
-- [ ] Create farewell utility function
+- [x] Create farewell utility function
   - Create `src/utils/farewell.ts` file
   - Implement `farewell(name: string): string` function
   - Function should return `"Goodbye, {name}!"` format

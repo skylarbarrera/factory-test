@@ -1,2 +1,10 @@
 # Progress Log
 
+## Iteration 1 - COMPLETE
+- Created farewell utility function at src/utils/farewell.ts
+- Added TypeScript type checking with tsconfig.json
+- Function signature: farewell(name: string): string
+- Returns: "Goodbye, {name}!" format
+- Added JSDoc documentation
+- Committed: a2d3b83
+
