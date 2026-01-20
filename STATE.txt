@@ -1,7 +1,7 @@
-CURRENT STATE: T004 completed
+CURRENT STATE: T005 completed
 
-Last completed: T004 - Create CSS foundation with responsive layout
-Next task: T005 - Build about page with bio and skills
+Last completed: T005 - Build about page with bio and skills
+Next task: T006 - Build projects page with grid layout
 
-Progress: 4/8 tasks completed
-Budget used: 6/8 points (T001:S + T002:S + T003:M + T004:M)
+Progress: 5/8 tasks completed
+Budget used: 7/8 points (T001:S + T002:S + T003:M + T004:M + T005:S)

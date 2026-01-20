@@ -23,3 +23,8 @@
 - **Commit:** d25aa94
 - **Summary:** Created comprehensive CSS foundation with custom properties, responsive navigation (hamburger menu on mobile, horizontal on desktop), flexbox footer, CSS Grid project cards (1/2/3 columns), and mobile-first breakpoints at 768px and 1024px
 - **Status:** passed
+
+#### T005: Build about page with bio and skills
+- **Commit:** 520fe5c
+- **Summary:** Created about.html with shared nav/footer, bio section with profile image area and placeholder text, skills organized by category (Frontend, Backend, Tools), optional experience timeline, and proper semantic HTML5 structure with heading hierarchy
+- **Status:** passed
