@@ -4,6 +4,11 @@
 // Mobile Navigation Toggle
 // ===========================
 
+/**
+ * Initialize mobile navigation toggle functionality
+ * Sets up event listener for hamburger menu to toggle mobile navigation visibility
+ * and manages ARIA attributes for accessibility compliance
+ */
 document.addEventListener('DOMContentLoaded', () => {
     const navToggle = document.querySelector('.nav-toggle');
     const navMenu = document.querySelector('.nav-menu');
@@ -31,6 +36,18 @@ if (contactForm) {
     // Email validation regex pattern
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+    /**
+     * Validates and handles contact form submission
+     * Performs client-side validation on all required fields including:
+     * - Name field (required, non-empty)
+     * - Email field (required, valid email format)
+     * - Subject field (required, non-empty)
+     * - Message field (required, non-empty)
+     *
+     * Displays error messages for invalid fields and success message on valid submission
+     *
+     * @param {Event} e - The form submit event
+     */
     contactForm.addEventListener('submit', (e) => {
         e.preventDefault();
 
