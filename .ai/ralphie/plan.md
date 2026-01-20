@@ -1,30 +1,24 @@
-# Plan: T001 - Set up project structure and base HTML template
+# Plan: T002 - Build shared navigation and footer components
 
 ## Goal
-Create the foundational directory structure and HTML5 boilerplate for the portfolio website.
+Add semantic navigation header with site logo/links and a footer with copyright to index.html.
 
 ## Task ID
-T001
+T002
 
 ## Files
-- **Create:** `index.html` - Base HTML5 template with semantic structure
-- **Create:** `css/` directory
-- **Create:** `js/` directory
-- **Create:** `assets/images/` directory
-- **Create:** `css/styles.css` - Empty placeholder file
-- **Create:** `js/main.js` - Empty placeholder file
+- **Modify:** `index.html` - Add `<header>`, `<nav>`, and `<footer>` elements
 
 ## Tests
-- Verify `index.html` exists
-- Verify `css/`, `js/`, and `assets/images/` directories exist
-- Verify proper HTML5 structure with semantic elements
-- Verify meta viewport tag for responsive design
-- Verify CSS and JS files are linked correctly
+- Verify `<nav>` element exists in index.html
+- Verify `<footer>` element exists in index.html
+- Verify navigation links to all four pages (Home, About, Projects, Contact)
+- Verify semantic structure with proper HTML5 elements
+- Verify mobile hamburger menu structure is in place
 
 ## Exit Criteria
-- All directories created
-- `index.html` contains valid HTML5 boilerplate
-- Meta viewport tag present
-- CSS file linked in `<head>`
-- JS file linked before closing `</body>`
-- Verify command passes: `test -f index.html && test -d css && test -d js && test -d assets/images && echo "Structure OK"`
+- Semantic `<header>` with `<nav>` containing site logo/name and navigation links
+- Navigation links to all four pages present
+- Semantic `<footer>` with copyright and social links placeholder
+- Mobile hamburger menu structure added (styling will be in T004)
+- Verify command passes: `grep -l '<nav>' index.html && grep -l '<footer>' index.html && echo "Nav/Footer OK"`
