@@ -28,3 +28,8 @@
 - **Commit:** 520fe5c
 - **Summary:** Created about.html with shared nav/footer, bio section with profile image area and placeholder text, skills organized by category (Frontend, Backend, Tools), optional experience timeline, and proper semantic HTML5 structure with heading hierarchy
 - **Status:** passed
+
+#### T006: Build projects page with grid layout
+- **Commit:** d79c9b8
+- **Summary:** Created projects.html with 6 project cards displaying title, description, tech tags, and demo/code links. Implemented responsive CSS Grid layout (1 col mobile, 2 col tablet, 3 col desktop) with hover effects on cards. Added page header section and comprehensive styling for About and Projects pages
+- **Status:** passed

@@ -1,7 +1,7 @@
-CURRENT STATE: T005 completed
+CURRENT STATE: T006 completed
 
-Last completed: T005 - Build about page with bio and skills
-Next task: T006 - Build projects page with grid layout
+Last completed: T006 - Build projects page with grid layout
+Next task: T007 - Build contact page with form
 
-Progress: 5/8 tasks completed
-Budget used: 7/8 points (T001:S + T002:S + T003:M + T004:M + T005:S)
+Progress: 6/8 tasks completed
+Budget used: 9/9 points (T001:S + T002:S + T003:M + T004:M + T005:S + T006:M)
