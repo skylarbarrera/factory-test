@@ -13,3 +13,13 @@
 - **Commit:** ba7f562
 - **Summary:** Added semantic header/nav with links to all four pages and footer with copyright and social links, including mobile hamburger menu structure
 - **Status:** passed
+
+#### T003: Create home page with hero section
+- **Commit:** e4f3a0a
+- **Summary:** Built complete home page with hero section (heading, tagline, CTA), about preview section, and featured projects section with 3 project cards using proper semantic HTML
+- **Status:** passed
+
+#### T004: Create CSS foundation with responsive layout
+- **Commit:** d25aa94
+- **Summary:** Created comprehensive CSS foundation with custom properties, responsive navigation (hamburger menu on mobile, horizontal on desktop), flexbox footer, CSS Grid project cards (1/2/3 columns), and mobile-first breakpoints at 768px and 1024px
+- **Status:** passed
