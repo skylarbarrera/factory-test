@@ -1,41 +1,27 @@
-# Task Plan: T006
+# Task Plan: T007
 
 ## Goal
-Build projects page with CSS Grid layout showing 6+ project cards with responsive columns (1/2/3).
+Build contact page with accessible form including name, email, subject, and message fields.
 
 ## Task ID
-T006
+T007
 
-## Files to Create/Modify
-- **Create:** `projects.html` - New projects page with shared nav/footer
-- **Modify:** `css/styles.css` - Add project card styles and grid layout
-
-## Implementation Details
-1. Create `projects.html` with semantic structure (header, nav, main, footer)
-2. Add at least 6 project cards, each containing:
-   - Image placeholder
-   - Project title
-   - Description text
-   - Tech tags list
-   - Links to demo and code
-3. Use CSS Grid for responsive layout:
-   - Mobile (< 768px): 1 column
-   - Tablet (>= 768px): 2 columns
-   - Desktop (>= 1024px): 3 columns
-4. Add hover effects on cards
+## Files
+- **Create:** `contact.html` - Contact page with shared nav/footer and contact form
+- **Modify:** `css/styles.css` - Add form styling consistent with site design
 
 ## Tests
-- Verify file exists: `test -f projects.html`
-- Verify grid CSS exists: `grep 'grid' css/styles.css`
-- Verify semantic HTML: `grep -l '<main>' projects.html`
-- Manual: Check responsive behavior at different breakpoints
+- Verify contact.html exists
+- Verify form and input/textarea elements are present
+- Check form accessibility (labels, proper HTML attributes)
+- Test visual consistency with existing pages
 
 ## Exit Criteria
-- ✅ `projects.html` file exists with shared nav/footer
-- ✅ At least 6 project cards present
-- ✅ CSS Grid layout configured with responsive breakpoints
-- ✅ Each card has image, title, description, tags, and links
-- ✅ Hover effects implemented
-- ✅ Verify command passes: `test -f projects.html && grep 'grid' css/styles.css && echo "Projects OK"`
-- ✅ Full test suite passes
-- ✅ Task status updated to `passed` in spec
+- `contact.html` created with shared navigation and footer
+- Contact form includes: name, email, subject, message fields
+- Form has proper accessibility (labels, aria attributes where appropriate)
+- Form is styled consistently with site design
+- Submit button present and styled
+- Optional contact info section added
+- Verification command passes: `test -f contact.html && grep -E '<form|<input|<textarea' contact.html && echo "Contact OK"`
+- Page follows semantic HTML structure like other pages
