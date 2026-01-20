@@ -1,32 +1,41 @@
-# Task Plan: T005
+# Task Plan: T006
 
 ## Goal
-Build about page with bio section, skills list, and proper semantic structure
+Build projects page with CSS Grid layout showing 6+ project cards with responsive columns (1/2/3).
 
 ## Task ID
-T005
+T006
 
 ## Files to Create/Modify
-- **Create:** `about.html` - New page with shared nav/footer, bio section, skills list
-- **Read:** `index.html` - Reference for nav/footer structure to maintain consistency
+- **Create:** `projects.html` - New projects page with shared nav/footer
+- **Modify:** `css/styles.css` - Add project card styles and grid layout
 
 ## Implementation Details
-1. Copy nav/footer structure from index.html to ensure consistency
-2. Create bio section with placeholder text and image area
-3. Create skills section using semantic list or skill cards
-4. Maintain proper heading hierarchy (h1 for page title, h2 for section titles)
-5. Use semantic HTML5 elements (main, section, article)
+1. Create `projects.html` with semantic structure (header, nav, main, footer)
+2. Add at least 6 project cards, each containing:
+   - Image placeholder
+   - Project title
+   - Description text
+   - Tech tags list
+   - Links to demo and code
+3. Use CSS Grid for responsive layout:
+   - Mobile (< 768px): 1 column
+   - Tablet (>= 768px): 2 columns
+   - Desktop (>= 1024px): 3 columns
+4. Add hover effects on cards
 
 ## Tests
-- Verify file exists: `test -f about.html`
-- Verify semantic structure: `grep -l '<main>' about.html`
-- Verify proper heading hierarchy
-- Verify skills list is present
+- Verify file exists: `test -f projects.html`
+- Verify grid CSS exists: `grep 'grid' css/styles.css`
+- Verify semantic HTML: `grep -l '<main>' projects.html`
+- Manual: Check responsive behavior at different breakpoints
 
 ## Exit Criteria
-1. about.html file created
-2. Contains shared nav and footer matching other pages
-3. Bio section with image area and text placeholder
-4. Skills list with semantic markup
-5. Proper heading hierarchy (h1, h2, h3)
-6. Verify command passes: `test -f about.html && grep -l '<main>' about.html && echo "About OK"`
+- ✅ `projects.html` file exists with shared nav/footer
+- ✅ At least 6 project cards present
+- ✅ CSS Grid layout configured with responsive breakpoints
+- ✅ Each card has image, title, description, tags, and links
+- ✅ Hover effects implemented
+- ✅ Verify command passes: `test -f projects.html && grep 'grid' css/styles.css && echo "Projects OK"`
+- ✅ Full test suite passes
+- ✅ Task status updated to `passed` in spec

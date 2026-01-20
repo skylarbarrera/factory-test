@@ -591,6 +591,188 @@ footer {
 }
 
 /* ==========================================================================
+   Page Header (About/Projects Pages)
+   ========================================================================== */
+.page-header {
+  padding: var(--spacing-3xl) var(--spacing-md);
+  background-color: var(--bg-secondary);
+  text-align: center;
+}
+
+.page-header h1 {
+  margin-bottom: var(--spacing-md);
+}
+
+.subtitle {
+  font-size: var(--font-size-lg);
+  color: var(--text-secondary);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   Bio Section (About Page)
+   ========================================================================== */
+.bio-section {
+  padding: var(--spacing-3xl) var(--spacing-md);
+  background-color: var(--bg-primary);
+}
+
+.bio-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.bio-image {
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.bio-image img {
+  width: 100%;
+  height: auto;
+}
+
+.bio-text h2 {
+  margin-bottom: var(--spacing-lg);
+}
+
+.bio-text p {
+  margin-bottom: var(--spacing-lg);
+}
+
+/* ==========================================================================
+   Skills Section (About Page)
+   ========================================================================== */
+.skills-section {
+  padding: var(--spacing-3xl) var(--spacing-md);
+  background-color: var(--bg-secondary);
+}
+
+.skills-section h2 {
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-xl);
+}
+
+.skill-category {
+  background-color: var(--bg-primary);
+  padding: var(--spacing-xl);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.skill-category h3 {
+  margin-bottom: var(--spacing-lg);
+  color: var(--primary-color);
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-list li {
+  padding: var(--spacing-sm) 0;
+  color: var(--text-secondary);
+  position: relative;
+  padding-left: var(--spacing-lg);
+}
+
+.skills-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--primary-color);
+  font-weight: var(--font-weight-bold);
+}
+
+/* ==========================================================================
+   Experience Section (About Page)
+   ========================================================================== */
+.experience-section {
+  padding: var(--spacing-3xl) var(--spacing-md);
+  background-color: var(--bg-primary);
+}
+
+.experience-section h2 {
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: var(--spacing-2xl);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.timeline-marker {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 12px;
+  height: 12px;
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  border: 3px solid var(--bg-primary);
+  box-shadow: 0 0 0 3px var(--border-color);
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 12px;
+  bottom: -var(--spacing-2xl);
+  width: 2px;
+  background-color: var(--border-color);
+}
+
+.timeline-item:last-child::before {
+  display: none;
+}
+
+.timeline-content h3 {
+  margin-bottom: var(--spacing-xs);
+}
+
+.timeline-company {
+  font-weight: var(--font-weight-semibold);
+  color: var(--primary-color);
+  margin-bottom: var(--spacing-xs);
+}
+
+.timeline-date {
+  font-size: var(--font-size-sm);
+  color: var(--text-light);
+  margin-bottom: var(--spacing-md);
+}
+
+/* ==========================================================================
+   All Projects Section (Projects Page)
+   ========================================================================== */
+.all-projects {
+  padding: var(--spacing-3xl) var(--spacing-md);
+  background-color: var(--bg-primary);
+}
+
+/* ==========================================================================
    Responsive Design - Desktop (1024px and up)
    ========================================================================== */
 @media (min-width: 1024px) {
@@ -614,7 +796,27 @@ footer {
 
   /* Sections */
   .about-preview,
-  .featured-projects {
+  .featured-projects,
+  .all-projects,
+  .bio-section,
+  .skills-section,
+  .experience-section {
     padding: var(--spacing-4xl) var(--spacing-md);
+  }
+
+  /* Bio Content - side by side on desktop */
+  .bio-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .bio-image {
+    flex-shrink: 0;
+    margin: 0;
+  }
+
+  /* Skills Grid - 3 columns on desktop */
+  .skills-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
